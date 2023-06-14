@@ -1,0 +1,5 @@
+Gracz porusza się przyciskami WASD, których ustawienie na klawiaturze w jednoznaczny i prosty sposób odpowiada za kierunki ruchu. Wybór dowolnego z przycisków wpływa na przyspieszenie gracza, którego prędkość jest zwiększana w czasie, nie występuje nagły zryw postaci w danym kierunku.
+
+Dodatkowo podobnym efektem może poszczycić się kamera, której przyspieszenie następuje z lekkim opóźnieniem, otrzymując docelowo efekt sprężynującej kamery, będący oczekiwanym, pożądanym oraz miłym dla oka efektem specjalnym zwiększającym efekt płynności oraz dynamiki stworzonej gry.
+
+Graczowi udostępnia się dodatkowo zmapowany przycisk E, który odpowiada za nagłą zmianę wektora ruchu, tak aby umożliwić wykonywanie graczowi nagłych manewrów dodatkowo znacząco wpływając na jego prędkość. Używanie jednak tej umiejętności wpływa na poziom staminy gracza, co powoduje, że nie można jej używać bez końca, zmuszając gracza do oszczędzania jej zasobów.
