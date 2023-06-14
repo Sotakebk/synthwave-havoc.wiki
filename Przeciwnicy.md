@@ -1,6 +1,8 @@
 # Przeciwnicy
 Strona poświęcona rodzajom przeciwników oraz zaimplementowanej do ich działania sztucznej inteligencji, gdyż jest ona newralgiczna do poprawnego działania gry i założonej mechaniki gry.
 
+Podstawowymi elementami sztucznej inteligencji przeciwników są zachowania i efektory.
+
 Przeciwnicy poruszają się w sposób losowy dobierając miejsca, do których chcą się udać. Jest to ich podstawowe ustawienie, które działa w momencie bezczynności. W momencie, w którym w obszarze widzenia przeciwnika pojawi się gracz podstawowe zachowanie jest nadpisywane przez algorytm śledzenia użytkownika, który jest unikatowy dla obu rodzajów przeciwników. Następnie przeciwnicy w momencie, gdy ruch gracza sprowadzi je na ściany będzie dążyć według zaimplementowanego algorytmu do zapobiegania kolizjom z otoczeniem poprzez zastosowanie wektorów ruchu przeciwnych do tych dążących do rzeczonej kolizji. Przeciwnicy w momencie dużego nagromadzenia ich w jednej lokacji używają skryptu zachowań, który powoduje utrzymanie stałej odległości między nimi celem ograniczenia efektu zatłoczenia powodującego spadki wydajności oraz będącym przykładowym czynnikiem powodujących nieoczekiwane działanie gry. Skrypt ten powoduje również naturalne rozproszenie przeciwników wokół gracza znacząco zwiększając poziom trudności gry, ponieważ zmniejsza pole manewru oraz pole ucieczki gracza. 
 
 ## Diaboł
