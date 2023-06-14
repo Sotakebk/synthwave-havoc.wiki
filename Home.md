@@ -5,5 +5,5 @@ Welcome to the official wiki of the game called Synthwave Havoc! It's created fo
 ## Contents
 1. [Story](https://github.com/krzysztofwodecki/synthwave-havoc/wiki/Story)
 1. [Enemies](https://github.com/krzysztofwodecki/synthwave-havoc/wiki/Enemies)
-1. [Guns](https://github.com/krzysztofwodecki/synthwave-havoc/wiki/Guns)
+1. [Broń](https://github.com/krzysztofwodecki/synthwave-havoc/wiki/Guns)
 1. [Levels](https://github.com/krzysztofwodecki/synthwave-havoc/wiki/Levels)
