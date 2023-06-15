@@ -2,7 +2,7 @@
 
 Witaj na oficjalnej wiki gry o nazwie Synthwave Havoc! Stworzona została na potrzeby projektu na uczelni o nazwie Programowanie Gier. Gra została stworzona, tak aby być swoistym piekłem pocisków, a gracz powinien uciekać przed hordami przeciwników oraz pocisków jednocześnie samemu strzelać i zabijać przeciwników.
 
-Do działania gry występuje potrzeba posiadania zainstalowanego Blendera na komputerze.
+Do działania gry występuje potrzeba posiadania zainstalowanego Blendera na komputerze, bez tego nie wyświetlą się postacie oraz przeciwnicy.
 
 ## Zawartość
 1. [Świat](https://github.com/krzysztofwodecki/synthwave-havoc/wiki/Świat)
