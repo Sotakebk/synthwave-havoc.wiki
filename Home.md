@@ -5,6 +5,7 @@ Witaj na oficjalnej wiki gry o nazwie Synthwave Havoc! Stworzona została na pot
 Do działania gry występuje potrzeba posiadania zainstalowanego Blendera na komputerze.
 
 ## Zawartość
+1. [Świat](https://github.com/krzysztofwodecki/synthwave-havoc/wiki/Świat)
 1. [Poruszanie](https://github.com/krzysztofwodecki/synthwave-havoc/wiki/Poruszanie)
 1. [Przeciwnicy](https://github.com/krzysztofwodecki/synthwave-havoc/wiki/Przeciwnicy)
 1. [Broń](https://github.com/krzysztofwodecki/synthwave-havoc/wiki/Broń)
